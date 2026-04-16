@@ -1,0 +1,164 @@
+================================================================================
+                    AXONSHIELD v1.1 - GUIA RAPIDA
+                    PyDroid 3 Edition para Moto G
+================================================================================
+
+INSTALACION EN 5 PASOS:
+================================================================================
+
+1. DESCARGAR PYDROID 3
+   - Abre Google Play Store
+   - Busca "PyDroid 3"
+   - Instala la app
+
+2. DESCARGAR AXONSHIELD
+   - Descarga el archivo: AXONSHIELD_PyDroid3.py
+   - Guarda en Downloads o Documents
+
+3. ABRIR EN PYDROID 3
+   - Abre PyDroid 3
+   - Toca "+" (crear archivo)
+   - Selecciona "Abrir archivo existente"
+   - Busca AXONSHIELD_PyDroid3.py
+
+4. EJECUTAR
+   - Toca el botón "▶ Run" (triángulo verde)
+   - La app se ejecutará en la terminal
+
+5. USAR LA APP
+   - Registrate o inicia sesión
+   - Explora los primeros auxilios
+   - Actualiza tu suscripción
+
+================================================================================
+CUENTAS DE PRUEBA:
+================================================================================
+
+USUARIO NORMAL:
+  Email: usuario@gmail.com
+  Contraseña: 123456
+
+ADMINISTRADOR (FUNDADOR):
+  Email: ac7280220@gmail.com
+  Contraseña: 123456
+
+================================================================================
+VERSIONES Y PRECIOS:
+================================================================================
+
+FREE ($0.00/mes)
+  ✓ Primeros auxilios básicos
+  ✓ RCP, Heimlich, Hemorragias, Quemaduras
+
+VIP ($9.99/mes)
+  ✓ Todo de FREE
+  ✓ Fracturas, Esguinces
+  ✓ Shock Hipovolémico
+
+GOLDEN ($29.99/mes)
+  ✓ Todo de VIP
+  ✓ Intoxicación
+  ✓ Infarto Agudo
+
+================================================================================
+PRIMEROS AUXILIOS DISPONIBLES:
+================================================================================
+
+FREE:
+  1. RCP - Reanimación Cardiopulmonar
+  2. Maniobra de Heimlich
+  3. Control de Hemorragias
+  4. Quemaduras
+
+VIP (adicionales):
+  5. Fracturas y Esguinces
+  6. Shock Hipovolémico
+
+GOLDEN (adicionales):
+  7. Intoxicación
+  8. Infarto Agudo
+
+================================================================================
+FUNCIONES DEL ADMINISTRADOR:
+================================================================================
+
+Panel de Administrador (solo con email: ac7280220@gmail.com)
+
+1. Ver usuarios registrados
+   - Lista de todos los usuarios
+   - Email, versión, fecha de registro
+
+2. Ver suscripciones activas
+   - Usuarios con planes activos
+   - Precios y fechas
+
+3. Ver pagos
+   - Historial de transacciones
+   - Total recaudado
+
+4. Estadísticas
+   - Total de usuarios
+   - Suscripciones activas
+   - Ingresos totales
+
+5. Configuración
+   - Cambiar precios
+   - Configurar PayPal
+
+================================================================================
+DATOS GUARDADOS:
+================================================================================
+
+Base de datos: axonshield_app.db
+Ubicación: Carpeta de PyDroid 3
+Datos:
+  - Usuarios (nombre, email, contraseña hasheada)
+  - Suscripciones (versión, fechas, estado)
+  - Pagos (monto, método, estado)
+  - Configuración (precios, email PayPal)
+
+HACER COPIA DE SEGURIDAD:
+  1. Abre Administrador de Archivos
+  2. Busca axonshield_app.db
+  3. Copia a Google Drive, OneDrive, etc.
+
+================================================================================
+SOLUCIÓN DE PROBLEMAS:
+================================================================================
+
+ERROR: "ModuleNotFoundError: No module named 'sqlite3'"
+SOLUCIÓN: Ve a Settings en PyDroid 3 e instala sqlite3 desde Pip
+
+ERROR: "Permission denied"
+SOLUCIÓN: Ve a Settings → Permissions y habilita Storage
+
+ERROR: La app se cierra
+SOLUCIÓN: Revisa la terminal para mensajes de error
+
+ERROR: No encuentro el archivo
+SOLUCIÓN: En PyDroid 3, ve a /storage/emulated/0/Download/
+
+================================================================================
+CONTACTO:
+================================================================================
+
+Desarrollador: Ángel Antonio Carmona García
+Email: ac7280220@gmail.com
+Marca: AXON
+Versión: 1.1
+
+================================================================================
+NOTAS IMPORTANTES:
+================================================================================
+
+✓ La app es completamente funcional en PyDroid 3
+✓ Todos los datos se guardan localmente
+✓ No requiere conexión a internet después de instalar
+✓ Puedes usar la app sin conexión
+✓ Los datos son privados y no se comparten
+✓ Puedes cambiar precios desde el panel admin
+✓ Puedes agregar más primeros auxilios en la BD
+
+================================================================================
+                        ¡DISFRUTA DE AXONSHIELD!
+================================================================================
