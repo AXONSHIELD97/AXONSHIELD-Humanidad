@@ -1,0 +1,295 @@
+================================================================================
+            AXONSHIELD - INSTALACIÓN PASO A PASO EN MOTO G
+================================================================================
+
+TIEMPO TOTAL: 10-15 minutos
+REQUISITOS: 
+  - Moto G Stylus 5G 2023
+  - Conexión a Internet
+  - PyDroid 3 instalado (desde Play Store)
+  - 50 MB de espacio libre
+
+================================================================================
+PASO 1: INSTALAR PYDROID 3 (Si no lo tienes)
+================================================================================
+
+1. Abre Google Play Store en tu Moto G
+2. Busca: "PyDroid 3"
+3. Toca el botón INSTALAR
+4. Espera a que termine la instalación
+5. Toca ABRIR
+
+Tiempo: 2-3 minutos
+
+================================================================================
+PASO 2: DESCARGAR AXONSHIELD DESDE GITHUB
+================================================================================
+
+OPCIÓN A: DESCARGAR COMO ZIP (RECOMENDADO)
+
+1. Abre Chrome o Firefox en tu Moto G
+2. Ve a: https://github.com/AXONSHIELD97/AXONSHIELD-Humanidad
+3. Toca el botón verde "Code" (arriba a la derecha)
+4. Selecciona "Download ZIP"
+5. Espera a que descargue (5-10 MB)
+6. Verás una notificación de descarga completada
+
+Tiempo: 2-3 minutos
+
+OPCIÓN B: DESCARGAR CON GIT (AVANZADO)
+
+1. Abre PyDroid 3
+2. Ve a Settings (⚙️)
+3. Busca "Pip" o "Packages"
+4. Instala: gitpython
+5. Abre Terminal en PyDroid 3
+6. Ejecuta:
+   cd /sdcard/Documents
+   git clone https://github.com/AXONSHIELD97/AXONSHIELD-Humanidad.git
+
+Tiempo: 3-5 minutos
+
+================================================================================
+PASO 3: EXTRAER EL ARCHIVO ZIP
+================================================================================
+
+1. Abre el Administrador de Archivos
+2. Ve a Downloads (Descargas)
+3. Busca: "AXONSHIELD-Humanidad-main.zip"
+4. Toca el archivo
+5. Selecciona "Extraer aquí"
+6. Espera a que se extraiga (1-2 minutos)
+7. Verás una carpeta: "AXONSHIELD-Humanidad-main"
+
+Tiempo: 2-3 minutos
+
+================================================================================
+PASO 4: ABRIR EN PYDROID 3
+================================================================================
+
+1. Abre PyDroid 3
+2. Toca el botón "+" (crear archivo) - arriba a la derecha
+3. Selecciona "Abrir archivo existente"
+4. Navega a: Downloads → AXONSHIELD-Humanidad-main
+5. Selecciona el archivo: "AXONSHIELD_PyDroid3.py"
+6. El archivo se abrirá en el editor
+
+Tiempo: 1-2 minutos
+
+================================================================================
+PASO 5: EJECUTAR LA APLICACIÓN
+================================================================================
+
+1. Con el archivo abierto en PyDroid 3
+2. Toca el botón "▶ Run" (triángulo verde) - arriba a la derecha
+3. Verás la terminal ejecutando el código
+4. Aparecerá el menú principal de AXONSHIELD
+
+MENÚ PRINCIPAL:
+------------------------------------------------------------
+AXONSHIELD v1.1 - PyDroid 3 Edition
+Primeros Auxilios y Seguridad
+------------------------------------------------------------
+Desarrollador: Angel Antonio Carmona Garcia (Fundador)
+Email: ac7280220@gmail.com
+Marca: AXON
+------------------------------------------------------------
+1. Registrarse
+2. Iniciar sesion
+3. Salir
+------------------------------------------------------------
+
+Tiempo: 1 minuto
+
+================================================================================
+PASO 6: CREAR TU CUENTA
+================================================================================
+
+1. Toca el número "1" (Registrarse)
+2. Presiona Enter
+3. Ingresa tu nombre completo (ej: Juan Pérez)
+4. Presiona Enter
+5. Ingresa tu email (ej: juan@gmail.com)
+6. Presiona Enter
+7. Ingresa tu contraseña (ej: 123456)
+8. Presiona Enter
+9. Verás: "Usuario registrado exitosamente"
+
+Tiempo: 1-2 minutos
+
+================================================================================
+PASO 7: INICIAR SESIÓN
+================================================================================
+
+1. Toca el número "2" (Iniciar sesion)
+2. Presiona Enter
+3. Ingresa tu email (el que registraste)
+4. Presiona Enter
+5. Ingresa tu contraseña
+6. Presiona Enter
+7. Verás: "Login exitoso"
+
+Tiempo: 1 minuto
+
+================================================================================
+PASO 8: EXPLORAR LA APLICACIÓN
+================================================================================
+
+Después de iniciar sesión, verás el MENÚ DE USUARIO:
+
+------------------------------------------------------------
+MENU - [Tu Nombre]
+Version: FREE
+------------------------------------------------------------
+1. Ver primeros auxilios
+2. Actualizar suscripcion
+3. Mi perfil
+4. Cerrar sesion
+------------------------------------------------------------
+
+OPCIÓN 1: Ver primeros auxilios
+- Muestra los primeros auxilios disponibles en tu versión
+- Selecciona un número para ver los pasos detallados
+- Ejemplo: "1" para RCP
+
+OPCIÓN 2: Actualizar suscripcion
+- FREE: $0.00/mes (básico)
+- VIP: $9.99/mes (avanzado)
+- GOLDEN: $29.99/mes (completo)
+
+OPCIÓN 3: Mi perfil
+- Ver tu información personal
+
+OPCIÓN 4: Cerrar sesion
+- Salir de tu cuenta
+
+Tiempo: Ilimitado (explora a tu ritmo)
+
+================================================================================
+CUENTAS DE PRUEBA (OPCIONAL)
+================================================================================
+
+Si quieres probar sin crear una cuenta:
+
+USUARIO NORMAL:
+  Email: usuario@gmail.com
+  Contraseña: 123456
+
+ADMINISTRADOR (FUNDADOR):
+  Email: ac7280220@gmail.com
+  Contraseña: 123456
+
+Nota: Estas son cuentas de demostración. Crea tu propia cuenta para uso real.
+
+================================================================================
+PANEL DE ADMINISTRADOR (SOLO FUNDADOR)
+================================================================================
+
+Si inicias sesión con: ac7280220@gmail.com
+
+Verás una opción adicional:
+4. Panel de administrador
+5. Cerrar sesion
+
+En el panel puedes:
+- Ver usuarios registrados
+- Ver suscripciones activas
+- Ver historial de pagos
+- Ver estadísticas
+- Cambiar precios
+- Configurar PayPal
+
+================================================================================
+GUARDAR DATOS (IMPORTANTE)
+================================================================================
+
+La base de datos se guarda automáticamente en:
+- Archivo: axonshield_app.db
+- Ubicación: Carpeta de PyDroid 3
+
+HACER COPIA DE SEGURIDAD:
+
+1. Abre Administrador de Archivos
+2. Navega a la carpeta de PyDroid 3
+3. Busca: axonshield_app.db
+4. Copia el archivo
+5. Pégalo en Google Drive, OneDrive o Dropbox
+
+================================================================================
+SOLUCIÓN DE PROBLEMAS
+================================================================================
+
+PROBLEMA 1: "ModuleNotFoundError: No module named 'sqlite3'"
+SOLUCIÓN:
+  1. Ve a PyDroid 3 Settings
+  2. Busca "Pip"
+  3. Instala: sqlite3
+
+PROBLEMA 2: "Permission denied"
+SOLUCIÓN:
+  1. Ve a PyDroid 3 Settings
+  2. Busca "Permissions"
+  3. Habilita "Storage" o "Files"
+
+PROBLEMA 3: "La app se cierra"
+SOLUCIÓN:
+  1. Verifica que el archivo no tenga errores
+  2. Intenta abrir nuevamente
+  3. Revisa la terminal para mensajes de error
+
+PROBLEMA 4: "No encuentro el archivo descargado"
+SOLUCIÓN:
+  1. En PyDroid 3, toca "+"
+  2. Selecciona "Abrir archivo existente"
+  3. Navega a: /storage/emulated/0/Download/
+
+PROBLEMA 5: "La app es muy lenta"
+SOLUCIÓN:
+  1. Cierra otras apps
+  2. Libera memoria
+  3. Reinicia tu Moto G
+
+================================================================================
+PRÓXIMOS PASOS
+================================================================================
+
+Después de instalar AXONSHIELD:
+
+1. ✅ Crea tu cuenta
+2. ✅ Explora los primeros auxilios
+3. ✅ Lee las guías paso a paso
+4. ✅ Actualiza tu suscripción si lo deseas
+5. ✅ Accede al panel de admin (si eres fundador)
+6. ✅ Haz una copia de seguridad de tus datos
+
+================================================================================
+INFORMACIÓN IMPORTANTE
+================================================================================
+
+✓ La app es completamente funcional en PyDroid 3
+✓ Todos los datos se guardan localmente en tu dispositivo
+✓ No requiere conexión a internet después de instalar
+✓ Puedes usar la app sin conexión
+✓ Los datos son privados y no se comparten
+✓ Puedes cambiar precios desde el panel admin
+✓ Puedes agregar más primeros auxilios en la BD
+
+================================================================================
+CONTACTO Y SOPORTE
+================================================================================
+
+Desarrollador: Ángel Antonio Carmona García
+Email: ac7280220@gmail.com
+Marca: AXON
+Versión: 1.1
+GitHub: https://github.com/AXONSHIELD97
+
+================================================================================
+                        ¡DISFRUTA DE AXONSHIELD!
+================================================================================
+
+Tiempo total de instalación: 10-15 minutos
+Dificultad: Muy fácil
+Requisitos: Solo PyDroid 3 y conexión a internet
+
+Cualquier pregunta, contacta a: ac7280220@gmail.com
