@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AXONSHIELD - Primeros Auxilios y Seguridad</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 30px;
+            transition: opacity 0.3s;
+        }
+
+        nav a:hover {
+            opacity: 0.8;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+
+        .cta-button {
+            background: #ff6b6b;
+            color: white;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 50px;
+            font-size: 18px;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .cta-button:hover {
+            background: #ff5252;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        .features {
+            padding: 80px 20px;
+            background: #f8f9fa;
+        }
+
+        .features h2 {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 50px;
+            color: #333;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .feature-card h3 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+
+        .feature-card p {
+            color: #666;
+            line-height: 1.8;
+        }
+
+        .pricing {
+            padding: 80px 20px;
+        }
+
+        .pricing h2 {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 50px;
+            color: #333;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .price-card {
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            padding: 40px 30px;
+            text-align: center;
+            transition: all 0.3s;
+        }
+
+        .price-card:hover {
+            border-color: #667eea;
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.2);
+        }
+
+        .price-card.featured {
+            border-color: #667eea;
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.2);
+            transform: scale(1.05);
+        }
+
+        .price-card h3 {
+            font-size: 24px;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .price {
+            font-size: 48px;
+            color: #667eea;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        .price-period {
+            color: #999;
+            margin-bottom: 30px;
+        }
+
+        .features-list {
+            text-align: left;
+            margin-bottom: 30px;
+            color: #666;
+        }
+
+        .features-list li {
+            list-style: none;
+            padding: 10px 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .features-list li:before {
+            content: "✓ ";
+            color: #4caf50;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        .devices {
+            padding: 80px 20px;
+            background: #f8f9fa;
+        }
+
+        .devices h2 {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 50px;
+            color: #333;
+        }
+
+        .device-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .device-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .device-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .device-image {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 60px;
+        }
+
+        .device-info {
+            padding: 20px;
+        }
+
+        .device-info h3 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .device-info p {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        .device-price {
+            font-size: 24px;
+            color: #667eea;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .testimonials {
+            padding: 80px 20px;
+        }
+
+        .testimonials h2 {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 50px;
+            color: #333;
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .testimonial-card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .stars {
+            color: #ffc107;
+            margin-bottom: 15px;
+        }
+
+        .testimonial-text {
+            color: #666;
+            margin-bottom: 15px;
+            font-style: italic;
+        }
+
+        .testimonial-author {
+            font-weight: bold;
+            color: #333;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-bottom: 30px;
+            text-align: left;
+        }
+
+        .footer-section h4 {
+            margin-bottom: 15px;
+        }
+
+        .footer-section a {
+            color: #bbb;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 10px;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: white;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #555;
+            padding-top: 20px;
+            color: #bbb;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            nav {
+                display: none;
+            }
+
+            .price-card.featured {
+                transform: scale(1);
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                🛡️ AXONSHIELD
+            </div>
+            <nav>
+                <a href="#features">Características</a>
+                <a href="#pricing">Precios</a>
+                <a href="#devices">Dispositivos</a>
+                <a href="#testimonials">Testimonios</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Primeros Auxilios en tu Bolsillo</h1>
+            <p>AXONSHIELD te guía paso a paso en emergencias médicas</p>
+            <button class="cta-button" onclick="scrollToSection('pricing')">Comprar Ahora</button>
+        </div>
+    </section>
+
+    <section class="features" id="features">
+        <div class="container">
+            <h2>¿Por qué AXONSHIELD?</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h3>📱 Disponible en Todas Partes</h3>
+                    <p>Funciona en Android, iOS, Web y dispositivos IoT. Acceso sin conexión a internet.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>🏥 8 Procedimientos Completos</h3>
+                    <p>RCP, Heimlich, Hemorragias, Quemaduras, Fracturas, Shock, Intoxicación, Infarto.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>🔒 Seguridad Militar-Grado</h3>
+                    <p>Encriptación AES-256, autenticación biométrica y privacidad garantizada.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>⚡ Respuesta Rápida</h3>
+                    <p>Guías paso a paso que puedes seguir en segundos durante emergencias.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>👥 Para Todos</h3>
+                    <p>Desde principiantes hasta profesionales médicos. Interfaz intuitiva y clara.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>🎓 Certificación Incluida</h3>
+                    <p>Obtén certificados de primeros auxilios completando nuestros cursos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <h2>Planes de Suscripción</h2>
+            <div class="pricing-grid">
+                <div class="price-card">
+                    <h3>FREE</h3>
+                    <div class="price">$0</div>
+                    <div class="price-period">Gratis para siempre</div>
+                    <ul class="features-list">
+                        <li>4 procedimientos básicos</li>
+                        <li>Acceso sin conexión</li>
+                        <li>Interfaz intuitiva</li>
+                        <li>Actualizaciones gratis</li>
+                    </ul>
+                    <button class="cta-button" onclick="alert('Descarga AXONSHIELD gratis')">Descargar Gratis</button>
+                </div>
+
+                <div class="price-card featured">
+                    <h3>VIP</h3>
+                    <div class="price">$9.99</div>
+                    <div class="price-period">por mes</div>
+                    <ul class="features-list">
+                        <li>6 procedimientos avanzados</li>
+                        <li>Acceso sin conexión</li>
+                        <li>Certificación incluida</li>
+                        <li>Soporte prioritario</li>
+                        <li>7 días gratis</li>
+                    </ul>
+                    <button class="cta-button" onclick="alert('Suscribirse a VIP')">Suscribirse Ahora</button>
+                </div>
+
+                <div class="price-card">
+                    <h3>GOLDEN</h3>
+                    <div class="price">$29.99</div>
+                    <div class="price-period">por mes</div>
+                    <ul class="features-list">
+                        <li>8 procedimientos completos</li>
+                        <li>Acceso sin conexión</li>
+                        <li>Certificación avanzada</li>
+                        <li>Soporte 24/7</li>
+                        <li>7 días gratis</li>
+                        <li>Actualizaciones prioritarias</li>
+                    </ul>
+                    <button class="cta-button" onclick="alert('Suscribirse a GOLDEN')">Suscribirse Ahora</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="devices" id="devices">
+        <div class="container">
+            <h2>Dispositivos AXONSHIELD</h2>
+            <div class="device-grid">
+                <div class="device-card">
+                    <div class="device-image">📱</div>
+                    <div class="device-info">
+                        <h3>App Móvil</h3>
+                        <p>Disponible en Google Play y App Store. Funciona en todos los dispositivos.</p>
+                        <div class="device-price">Gratis - $29.99/mes</div>
+                        <button class="cta-button" onclick="alert('Descargar app')">Descargar</button>
+                    </div>
+                </div>
+
+                <div class="device-card">
+                    <div class="device-image">🖥️</div>
+                    <div class="device-info">
+                        <h3>Web Platform</h3>
+                        <p>Acceso desde cualquier navegador. Sincronización automática con tu móvil.</p>
+                        <div class="device-price">Gratis - $29.99/mes</div>
+                        <button class="cta-button" onclick="alert('Acceder a web')">Abrir Web</button>
+                    </div>
+                </div>
+
+                <div class="device-card">
+                    <div class="device-image">🔌</div>
+                    <div class="device-info">
+                        <h3>Dispositivo IoT (ESP32)</h3>
+                        <p>Punto de acceso WiFi para emergencias. Botón SOS integrado.</p>
+                        <div class="device-price">$49.99</div>
+                        <button class="cta-button" onclick="alert('Comprar dispositivo')">Comprar Ahora</button>
+                    </div>
+                </div>
+
+                <div class="device-card">
+                    <div class="device-image">⌚</div>
+                    <div class="device-info">
+                        <h3>Smartwatch</h3>
+                        <p>Acceso rápido a procedimientos desde tu reloj inteligente.</p>
+                        <div class="device-price">Próximamente</div>
+                        <button class="cta-button" onclick="alert('Notificarse')">Notificarme</button>
+                    </div>
+                </div>
+
+                <div class="device-card">
+                    <div class="device-image">🏥</div>
+                    <div class="device-info">
+                        <h3>Sistema Hospitalario</h3>
+                        <p>Integración para hospitales y centros médicos.</p>
+                        <div class="device-price">Contactar</div>
+                        <button class="cta-button" onclick="alert('Contactar ventas')">Contactar</button>
+                    </div>
+                </div>
+
+                <div class="device-card">
+                    <div class="device-image">🚑</div>
+                    <div class="device-info">
+                        <h3>Ambulancia</h3>
+                        <p>Sistema completo para vehículos de emergencia.</p>
+                        <div class="device-price">Contactar</div>
+                        <button class="cta-button" onclick="alert('Contactar ventas')">Contactar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <h2>Lo que Dicen Nuestros Usuarios</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <div class="testimonial-text">"AXONSHIELD me salvó la vida. Pude hacer RCP correctamente gracias a la guía paso a paso."</div>
+                    <div class="testimonial-author">- María García, Madrid</div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <div class="testimonial-text">"Como médico, recomiendo AXONSHIELD a todos mis pacientes. Es preciso y fácil de usar."</div>
+                    <div class="testimonial-author">- Dr. Juan López, Barcelona</div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <div class="testimonial-text">"La mejor app de primeros auxilios que he usado. Interfaz clara y procedimientos completos."</div>
+                    <div class="testimonial-author">- Carlos Rodríguez, Valencia</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>AXONSHIELD</h4>
+                    <a href="#">Sobre Nosotros</a>
+                    <a href="#">Características</a>
+                    <a href="#">Precios</a>
+                    <a href="#">Blog</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Soporte</h4>
+                    <a href="#">Centro de Ayuda</a>
+                    <a href="#">Contacto</a>
+                    <a href="#">FAQ</a>
+                    <a href="#">Reportar Bug</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <a href="#">Política de Privacidad</a>
+                    <a href="#">Términos de Servicio</a>
+                    <a href="#">Licencia</a>
+                    <a href="#">Cookies</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Síguenos</h4>
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">YouTube</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 AXONSHIELD. Todos los derechos reservados. | Desarrollado por Ángel Antonio Carmona García</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function scrollToSection(sectionId) {
+            const element = document.getElementById(sectionId);
+            if (element) {
+                element.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+    </script>
+</body>
+</html>
