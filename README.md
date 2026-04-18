@@ -145,21 +145,6 @@ Nuestra misión es **salvar vidas** proporcionando guías paso a paso de primero
 - **[Guía Rápida](GUIA_RAPIDA_AXONSHIELD.txt)** - Referencia rápida
 - **[API Reference](docs/API.md)** - Referencia técnica
 
----
-
-## 👤 Cuentas de Prueba
-
-### Usuario Normal
-```
-Email: usuario@gmail.com
-Contraseña: 123456
-```
-
-### Administrador (Fundador)
-```
-Email: ac7280220@gmail.com
-Contraseña: 123456
-```
 
 ---
 
@@ -176,67 +161,6 @@ AXONSHIELD/
 │   ├── DATABASE.md                  # Esquema de BD
 │   └── FEATURES.md                  # Características detalladas
 └── LICENSE                          # Licencia propietaria
-```
-
----
-
-## 💾 Base de Datos
-
-### Tablas Principales
-
-**usuarios**
-- id (INTEGER PRIMARY KEY)
-- nombre (TEXT UNIQUE)
-- email (TEXT UNIQUE)
-- password (TEXT - SHA-256)
-- version (TEXT)
-- es_admin (INTEGER)
-- fecha_registro (TEXT)
-
-**suscripciones**
-- id (INTEGER PRIMARY KEY)
-- usuario_id (INTEGER)
-- version (TEXT)
-- fecha_inicio (TEXT)
-- fecha_fin (TEXT)
-- precio (REAL)
-- metodo_pago (TEXT)
-- estado (TEXT)
-
-**primeros_auxilios**
-- id (INTEGER PRIMARY KEY)
-- titulo (TEXT)
-- descripcion (TEXT)
-- pasos (TEXT)
-- version_minima (TEXT)
-
-**pagos**
-- id (INTEGER PRIMARY KEY)
-- usuario_id (INTEGER)
-- monto (REAL)
-- metodo (TEXT)
-- estado (TEXT)
-- fecha (TEXT)
-- transaccion_id (TEXT)
-
----
-
-## 🔄 Flujo de Uso
-
-```
-1. Inicio
-   ↓
-2. Registrarse / Iniciar Sesión
-   ↓
-3. Ver Primeros Auxilios
-   ↓
-4. Seleccionar Procedimiento
-   ↓
-5. Leer Guía Paso a Paso
-   ↓
-6. (Opcional) Actualizar Suscripción
-   ↓
-7. (Admin) Gestionar Sistema
 ```
 
 ---
